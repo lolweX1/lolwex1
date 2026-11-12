@@ -1,6 +1,13 @@
 ## Hello!
-Senior high school student, future engineer/CS
 My website/portfolio: [https://lolwex1.github.io/](https://lolwex1.github.io/)
+
+My games: [https://lolwex1.itch.io/](https://lolwex1.itch.io/)
+
+I love making games and complex algorithms.
+
+My biggest achievements: developing a AI that can play WeiQI and an electrical grid simulator. 
+
+Proficient in: Python, C, C++, Javascript, Godot, Blender, Krita
 
 <!--
 **lolweX1/lolwex1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
