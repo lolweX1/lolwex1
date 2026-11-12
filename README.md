@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hello!
+Senior high school student, future engineer/CS
+My website/portfolio: [https://lolwex1.github.io/](https://lolwex1.github.io/)
 
 <!--
 **lolweX1/lolwex1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
